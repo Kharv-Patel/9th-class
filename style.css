@@ -1,0 +1,37 @@
+input[type="text"] {
+background-color: chocolate;
+}
+ul>li {
+    color: red;
+}
+h1+h2 {
+    color: blue;
+}
+li:hover {
+    background-color: #fff;
+}
+li:nth-child(3){
+    color: green;
+}
+p:not(:first-of-type){
+    color: orange;  
+}
+body {
+    background-color: #000000;
+}
+h1 {
+    color: #fff;
+}
+p {
+    color: #fff;
+}
+li::before {
+    content: "⚡";
+}
+a::after{
+    content:"🚀";
+}
+p::first-letter {
+    font-size:200%;
+    color: orange;
+}
